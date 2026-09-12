@@ -1,0 +1,19 @@
+# Maple Street Tool Share
+
+The neighborhood's shed of shared tools. Volunteers use tool_share.py to
+answer the questions people ask at the shed door.
+
+## The tools
+
+TOOLS in tool_share.py lists every tool in shed order, the order they hang
+on the wall. Each tool is a list of four strings:
+
+    [name, kind, status, borrower]
+
+- kind is a word like 'drill', 'saw' or 'ladder', always lowercase.
+- status is 'in' (on the wall) or 'out' (someone has it).
+- borrower is the neighbor who has it, or '' when the tool is in.
+
+## What the program promises
+
+- checked_out(tools) gives the names of every tool that is out, in shed order.
