@@ -17,3 +17,5 @@ on the wall. Each tool is a list of four strings:
 ## What the program promises
 
 - checked_out(tools) gives the names of every tool that is out, in shed order.
+- available_tools(tools, kind) gives the names of the tools of that kind that
+  are in the shed, in shed order. A kind the shed doesn't have gives [].

@@ -25,6 +25,25 @@ def checked_out(tools):
     return names
 
 
+def available_tools(tools, kind):
+    """Return the names of the tools of one kind that are in the shed, in shed order.
+
+    >>> available_tools(TOOLS, 'drill')
+    ['Blue drill']
+    >>> available_tools(TOOLS, 'ladder')
+    ['Long ladder', 'Step ladder']
+    >>> available_tools(TOOLS, 'saw')
+    ['Jigsaw']
+    >>> available_tools(TOOLS, 'sander')
+    []
+    """
+    names = []
+    for tool in tools:
+        if tool[1] == kind and tool[2] == 'in':
+            names.append(tool[0])
+    return names
+
+
 if __name__ == "__main__":
     import doctest
     doctest.testmod()
