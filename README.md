@@ -19,3 +19,6 @@ on the wall. Each tool is a list of four strings:
 - checked_out(tools) gives the names of every tool that is out, in shed order.
 - available_tools(tools, kind) gives the names of the tools of that kind that
   are in the shed, in shed order. A kind the shed doesn't have gives [].
+- who_has(tools, name) gives the borrower of the tool with that exact name,
+  or None if that tool is in the shed or isn't one of ours. Names must match
+  exactly, capitals included.

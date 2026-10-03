@@ -44,6 +44,22 @@ def available_tools(tools, kind):
     return names
 
 
+def who_has(tools, name):
+    """Return who has the named tool, or None if it's in or isn't ours.
+
+    >>> who_has(TOOLS, 'Hand saw')
+    'Marcus'
+    >>> print(who_has(TOOLS, 'Jigsaw'))
+    None
+    >>> print(who_has(TOOLS, 'hand saw'))
+    None
+    """
+    for tool in tools:
+        if tool[0] == name and tool[2] == 'out':
+            return tool[3]
+    return None
+
+
 if __name__ == "__main__":
     import doctest
     doctest.testmod()
