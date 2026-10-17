@@ -38,7 +38,7 @@ def available_tools(tools, kind):
     []
     """
     names = []
-    for tool in tools:
+    for tool in tools[1:]:  # skip the header row
         if tool[1] == kind and tool[2] == 'in':
             names.append(tool[0])
     return names
