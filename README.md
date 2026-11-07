@@ -22,3 +22,8 @@ on the wall. Each tool is a list of four strings:
 - who_has(tools, name) gives the borrower of the tool with that exact name,
   or None if that tool is in the shed or isn't one of ours. Names must match
   exactly, capitals included.
+
+## Adding to the program
+
+Read this page first. Every function's examples use TOOLS; press Run on
+tool_share.py and every example should pass before you share a change.
